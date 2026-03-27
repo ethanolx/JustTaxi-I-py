@@ -1,0 +1,15 @@
+Translational Movement
+----------------------
+x-axis/roll axis: forward/backward
+y-axis/pitch axis: left/right
+z-axis/yaw axis: up/down
+
+Rotational Movement
+-------------------
+x-axis: rotation about roll axis (-up for left side, +up for right side)
+y-axis: rotation about pitch axis (-downward nose, +upward nose)
+z-axis: rotation about yaw axis (-nose turns left, +nose turns right)
+
+See Also
+--------
+http://www.formula1-dictionary.net/motions_of_f1_car.html

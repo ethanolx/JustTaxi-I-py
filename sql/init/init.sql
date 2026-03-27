@@ -1,0 +1,8 @@
+DROP DATABASE IF EXISTS JustTaxi;
+GO
+
+CREATE DATABASE JustTaxi;
+GO
+
+USE master;
+GO

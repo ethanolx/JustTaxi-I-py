@@ -1,0 +1,14 @@
+# Data Files (extremely huge)
+data/
+
+# Temporary Files
+tmp/
+
+# Virtual Environment
+.venv
+
+# Dask Files
+dask-worker-space
+
+# Dashboard
+Dashboard.pbix
